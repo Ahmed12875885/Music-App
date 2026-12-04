@@ -9,11 +9,13 @@ class CustomButtonOnboarding extends StatelessWidget {
   const CustomButtonOnboarding({super.key, required this.onPressed, required this.buttonText});
   final VoidCallback onPressed;
   final String buttonText;
+
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
         MaterialButton(
+          onPressed: onPressed,
           child: Container(
             alignment: Alignment.center,
             width: WidthManager.w150,
@@ -41,8 +43,7 @@ class CustomButtonOnboarding extends StatelessWidget {
                 fontWeight: FontWeight.w400,
               ),
             ),
-          ),
-          onPressed: () {},
+          )
         ),
       ],
     );

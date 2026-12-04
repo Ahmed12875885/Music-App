@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/height_manager.dart';
-import 'package:musicapp/core/resources/image_manager.dart';
 import 'package:musicapp/core/resources/opacity_manager.dart';
+import 'package:musicapp/core/resources/routes_manager.dart';
 import 'package:musicapp/core/resources/strings_manager.dart';
 import 'package:musicapp/features/onboardingscreen/widget/custom_button_onboarding.dart';
 import 'package:musicapp/features/onboardingscreen/widget/custom_image.dart';
@@ -37,7 +37,9 @@ class OnboardingScreen extends StatelessWidget {
               CustomTitleOnboardingScreen(),
               SizedBox(height: HeightManager.h50),
               CustomButtonOnboarding(
-                onPressed: () {},
+                onPressed: () {
+                  Navigator.pushReplacementNamed(context, RouteName.kHomeScreen1);
+                },
                 buttonText: StringsManager.konboardingButtonText,
               ),
               CustomImage(),
