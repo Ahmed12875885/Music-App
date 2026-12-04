@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/height_manager.dart';
+import 'package:musicapp/core/resources/image_manager.dart';
 import 'package:musicapp/core/resources/opacity_manager.dart';
+import 'package:musicapp/core/resources/strings_manager.dart';
 import 'package:musicapp/features/onboardingscreen/widget/custom_button_onboarding.dart';
+import 'package:musicapp/features/onboardingscreen/widget/custom_image.dart';
 import 'package:musicapp/features/onboardingscreen/widget/custom_title_onboarding_screen.dart';
 
 class OnboardingScreen extends StatelessWidget {
@@ -30,18 +33,18 @@ class OnboardingScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-                SizedBox(
-                  height: HeightManager.h50,
-                ),
+              SizedBox(height: HeightManager.h40),
               CustomTitleOnboardingScreen(),
-              SizedBox(
-                height: HeightManager.h50,
+              SizedBox(height: HeightManager.h50),
+              CustomButtonOnboarding(
+                onPressed: () {},
+                buttonText: StringsManager.konboardingButtonText,
               ),
-              CustomButtonOnboarding(),
+              CustomImage(),
             ],
+          ),
         ),
       ),
-      )
     );
   }
 }
