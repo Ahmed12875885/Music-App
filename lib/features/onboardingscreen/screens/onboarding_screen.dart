@@ -38,7 +38,7 @@ class OnboardingScreen extends StatelessWidget {
               SizedBox(height: HeightManager.h50),
               CustomButtonOnboarding(
                 onPressed: () {
-                  Navigator.pushReplacementNamed(context, RouteName.kHomeScreen1);
+                  Navigator.pushReplacementNamed(context, RouteName.kMainHomeScreen);
                 },
                 buttonText: StringsManager.konboardingButtonText,
               ),

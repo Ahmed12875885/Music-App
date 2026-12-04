@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-
-
-class HomeController {
+class MainnHomeController {
   static  List<Icon> homeIcons = [
     Icon(Icons.align_horizontal_left_outlined),
     Icon(Icons.home_outlined),
