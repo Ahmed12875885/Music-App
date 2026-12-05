@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
+import 'package:musicapp/core/resources/font_size_manager.dart';
 import 'package:musicapp/core/resources/horizontal_manager.dart';
+import 'package:musicapp/core/resources/strings_manager.dart';
 import 'package:musicapp/core/resources/vertical_manager.dart';
 import 'package:musicapp/features/home/widget/custom_textfiled_widget.dart';
 
@@ -27,11 +29,23 @@ class HomeScreen1 extends StatelessWidget {
           ),
         ),
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: HorizontalManager.h16, vertical: VerticalManager.v32),
+              padding: EdgeInsets.symmetric(horizontal: HorizontalManager.h16, vertical: VerticalManager.v32),
               child: 
               CustomTextFieldWidget(),
+            ),
+            Padding(
+              padding: EdgeInsets.only(left: HorizontalManager.h24),
+              child: Text(
+                StringsManager.kRecentlyPlayedText,
+                style: TextStyle(
+                  color: ColorsManager.kcolorwhite,
+                  fontSize: FontSizeManager.kfontSize18,
+                  fontWeight: FontWeight.w400,
+                ),
+              ),
             ),
           ],
         ),

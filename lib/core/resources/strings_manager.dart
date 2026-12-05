@@ -3,5 +3,7 @@ class StringsManager {
   static const String konboardingTitle2 = "Music";
   static const String konboardingTitle3 = "Find Your Latest Favourite Music \n From Our Collection";
   static const String konboardingButtonText = "Get Started";
-  static const String konboardingHintText = "Search Song";
+  static const String kHomeHintText = "Search Song";
+  static const String kRecentlyPlayedText = "Recently Played";
+
 }

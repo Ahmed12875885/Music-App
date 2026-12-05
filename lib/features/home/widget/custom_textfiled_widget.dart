@@ -15,7 +15,7 @@ class CustomTextFieldWidget extends StatelessWidget {
                       contentPadding: EdgeInsets.symmetric(vertical: VerticalManager.v15),
                       fillColor: Colors.white.withOpacity(OpacityManager.o0_6),
                       filled: true,
-                      hintText: StringsManager.konboardingHintText,
+                      hintText: StringsManager.kHomeHintText,
                       hintStyle: TextStyle(color: ColorsManager.kcolorwhite),
                       prefixIcon: Padding(
                         padding:  EdgeInsets.only(left: HorizontalManager.h24),
