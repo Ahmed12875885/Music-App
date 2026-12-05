@@ -3,14 +3,14 @@ import 'package:musicapp/controller/home_controller.dart';
 
 import 'package:musicapp/features/home/widget/custom_botton_nav_bar_main_home.dart';
 
-class HomeScreen1 extends StatefulWidget {
-  const HomeScreen1({super.key});
+class MainHomeScreen extends StatefulWidget {
+  const MainHomeScreen({super.key});
 
   @override
-  State<HomeScreen1> createState() => _HomeScreen1State();
+  State<MainHomeScreen> createState() => _MainHomeScreenState();
 }
 
-class _HomeScreen1State extends State<HomeScreen1> {
+class _MainHomeScreenState extends State<MainHomeScreen> {
   int index = 0;
   @override
   Widget build(BuildContext context) {

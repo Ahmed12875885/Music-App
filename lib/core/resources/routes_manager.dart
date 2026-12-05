@@ -9,8 +9,8 @@ class RoutesManager {
 
     RouteName.kSplashScreen:(context) => Splashscreen(),
     RouteName.kOnboardingScreen :(context) => OnboardingScreen(),
-    RouteName.kMainHomeScreen :(context) => HomeScreen1(),
-    RouteName.kHomeScreen2 :(context) => HomeScreen2(),
+    RouteName.kMainHomeScreen :(context) => MainHomeScreen(),
+    RouteName.kHomeScreen2 :(context) => HomeScreen1(),
   };
 }
 

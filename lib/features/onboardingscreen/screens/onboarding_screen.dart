@@ -26,7 +26,7 @@ class OnboardingScreen extends StatelessWidget {
               end: Alignment(AlignmentManagerX.x_0_20, AlignmentManagerY.y0_98),
               colors: [
                 ColorsManager.kprimary,
-                ColorsManager.kprimary2.withOpacity(OpacityManager.o0_85),
+                ColorsManager.kprimary2.withValues(alpha: OpacityManager.o0_85),
               ],
             ),
           ),

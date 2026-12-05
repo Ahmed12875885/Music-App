@@ -29,7 +29,7 @@ class CustomImage extends StatelessWidget {
                   end: Alignment(AlignmentManagerX.x0,AlignmentManagerY.y_1),
                   colors: [
                     ColorsManager.kprimary,
-                    ColorsManager.kcolor2.withOpacity(OpacityManager.o0),
+                    ColorsManager.kcolor2.withValues(alpha: OpacityManager.o0),
                   ],
                 ),
               ),

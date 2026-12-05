@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:musicapp/features/home/screens/home_screen1.dart';
 class MainnHomeController {
   static  List<Icon> homeIcons = [
     Icon(Icons.align_horizontal_left_outlined),
@@ -14,11 +15,7 @@ class MainnHomeController {
         child: Text('Left menu'),
       ),
     ),
-    Scaffold(
-      body: Center(
-        child: Text('Home'),
-      ),
-    ),
+    HomeScreen1(),
     Scaffold(
       body: Center(
         child: Text('Favorite'),

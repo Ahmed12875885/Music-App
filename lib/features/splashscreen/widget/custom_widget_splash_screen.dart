@@ -13,7 +13,7 @@ class CustomWidgetSplashScreen extends StatelessWidget {
         decoration: BoxDecoration(gradient: LinearGradient(
           begin: Alignment(AlignmentManagerX.x0_20, AlignmentManagerY.y_0_98),
           end: Alignment(AlignmentManagerX.x_0_20, AlignmentManagerY.y0_98),
-          colors: [ColorsManager.kprimary,ColorsManager.kprimary2.withOpacity(OpacityManager.o0_85)])),
+          colors: [ColorsManager.kprimary,ColorsManager.kprimary2.withValues(alpha: OpacityManager.o0_85)])),
           child: Center(child: Image(
           width: WidthManager.w150,
           height: HeightManager.h150,
