@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
+import 'package:musicapp/core/resources/horizontal_manager.dart';
+import 'package:musicapp/core/resources/vertical_manager.dart';
 import 'package:musicapp/features/home/widget/custom_textfiled_widget.dart';
 
 
@@ -27,7 +29,7 @@ class HomeScreen1 extends StatelessWidget {
         child: Column(
           children: [
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 32.0),
+              padding: const EdgeInsets.symmetric(horizontal: HorizontalManager.h16, vertical: VerticalManager.v32),
               child: 
               CustomTextFieldWidget(),
             ),

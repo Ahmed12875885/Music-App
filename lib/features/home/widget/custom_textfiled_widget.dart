@@ -1,5 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
+import 'package:musicapp/core/resources/horizontal_manager.dart';
+import 'package:musicapp/core/resources/opacity_manager.dart';
+import 'package:musicapp/core/resources/radius_manager.dart';
+import 'package:musicapp/core/resources/strings_manager.dart';
+import 'package:musicapp/core/resources/vertical_manager.dart';
 class CustomTextFieldWidget extends StatelessWidget {
   const CustomTextFieldWidget({super.key});
 
@@ -7,16 +12,20 @@ class CustomTextFieldWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextField(
                     decoration: InputDecoration(
-                      fillColor: Colors.white.withValues(alpha: 0.7),
+                      contentPadding: EdgeInsets.symmetric(vertical: VerticalManager.v15),
+                      fillColor: Colors.white.withOpacity(OpacityManager.o0_6),
                       filled: true,
-                      hintText: 'Search Song',
+                      hintText: StringsManager.konboardingHintText,
                       hintStyle: TextStyle(color: ColorsManager.kcolorwhite),
-                      prefixIcon: Icon(
-                        Icons.search,
-                        color: ColorsManager.kcolorwhite,
+                      prefixIcon: Padding(
+                        padding:  EdgeInsets.only(left: HorizontalManager.h24),
+                        child: Icon(
+                          Icons.search,
+                          color: ColorsManager.kcolorwhite,
+                        ),
                       ),
                       border: OutlineInputBorder(
-                        borderRadius: BorderRadius.circular(50),
+                        borderRadius: BorderRadius.circular(RadiusManager.r50),
                       ),
                     ),
                   );
