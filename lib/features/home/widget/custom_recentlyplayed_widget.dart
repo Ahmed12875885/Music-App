@@ -8,7 +8,6 @@ import 'package:musicapp/core/resources/width_manager.dart';
 
 class CustomRecentlyplayedWidget extends StatelessWidget {
   const CustomRecentlyplayedWidget({super.key});
-
   @override
   Widget build(BuildContext context) {
     return Expanded(
