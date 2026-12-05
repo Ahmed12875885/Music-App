@@ -3,8 +3,10 @@ import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/font_size_manager.dart';
 import 'package:musicapp/core/resources/horizontal_manager.dart';
+import 'package:musicapp/core/resources/image_manager.dart';
 import 'package:musicapp/core/resources/strings_manager.dart';
 import 'package:musicapp/core/resources/vertical_manager.dart';
+import 'package:musicapp/features/home/widget/custom_recentlyplayed_widget.dart';
 import 'package:musicapp/features/home/widget/custom_textfiled_widget.dart';
 
 
@@ -47,6 +49,7 @@ class HomeScreen1 extends StatelessWidget {
                 ),
               ),
             ),
+            CustomRecentlyplayedWidget(),
           ],
         ),
       ),

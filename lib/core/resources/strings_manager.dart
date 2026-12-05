@@ -5,5 +5,6 @@ class StringsManager {
   static const String konboardingButtonText = "Get Started";
   static const String kHomeHintText = "Search Song";
   static const String kRecentlyPlayedText = "Recently Played";
-
+  static const String kWhoSaysText = "Who Says";
+  static const String kSelenaGomezText = "Selena Gomez";
 }
