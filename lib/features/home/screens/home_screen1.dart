@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/font_size_manager.dart';
+import 'package:musicapp/core/resources/height_manager.dart';
 import 'package:musicapp/core/resources/horizontal_manager.dart';
-import 'package:musicapp/core/resources/image_manager.dart';
 import 'package:musicapp/core/resources/strings_manager.dart';
 import 'package:musicapp/core/resources/vertical_manager.dart';
 import 'package:musicapp/features/home/widget/custom_recentlyplayed_widget.dart';
@@ -49,7 +49,8 @@ class HomeScreen1 extends StatelessWidget {
                 ),
               ),
             ),
-            CustomRecentlyplayedWidget(),
+            SizedBox(height:HeightManager.h24),
+            CustomRecentlyplayedWidget(count: 3,songName: StringsManager.kSelenaGomezText,whoSong: StringsManager.kWhoSaysText,),
           ],
         ),
       ),

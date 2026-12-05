@@ -13,7 +13,7 @@ class CustomTextFieldWidget extends StatelessWidget {
     return TextField(
                     decoration: InputDecoration(
                       contentPadding: EdgeInsets.symmetric(vertical: VerticalManager.v15),
-                      fillColor: Colors.white.withOpacity(OpacityManager.o0_6),
+                      fillColor: Colors.white.withValues(alpha: OpacityManager.o0_6),
                       filled: true,
                       hintText: StringsManager.kHomeHintText,
                       hintStyle: TextStyle(color: ColorsManager.kcolorwhite),
