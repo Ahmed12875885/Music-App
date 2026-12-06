@@ -7,6 +7,8 @@ class HeightManager {
   static const double h24= 24;
   static const double h1= 1;
   static const double h9= 9;
+  static const double h10= 10;
   static const double h4= 4;
   static const double h70= 70;
+  static const double h220= 220;
 }
