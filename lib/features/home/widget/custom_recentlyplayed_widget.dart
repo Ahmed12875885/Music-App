@@ -4,16 +4,18 @@ import 'package:musicapp/core/resources/font_size_manager.dart';
 import 'package:musicapp/core/resources/height_manager.dart';
 import 'package:musicapp/core/resources/horizontal_manager.dart';
 import 'package:musicapp/core/resources/radius_manager.dart';
+
 import 'package:musicapp/core/resources/width_manager.dart';
 import 'package:musicapp/features/home/models/recently_played_model.dart';
 
 class CustomRecentlyplayedWidget extends StatelessWidget {
   const CustomRecentlyplayedWidget({
     super.key,
-    required this.recentlyPlayedModels,
+    required this.recentlyPlayedModels, required this.ontap,
   });
 
   final List<RecentlyPlayedModel> recentlyPlayedModels;
+  final GestureTapCallback ontap;
 
   @override
   Widget build(BuildContext context) {
@@ -26,9 +28,8 @@ class CustomRecentlyplayedWidget extends StatelessWidget {
           itemBuilder: (context, index) {
             final song = recentlyPlayedModels[index];
             return GestureDetector(
-              onTap: () {
-                print("object");
-              },
+              onTap:ontap 
+              ,
               child: Column(
                 children: [
                   ClipRRect(

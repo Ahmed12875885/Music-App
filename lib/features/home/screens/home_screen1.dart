@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:musicapp/controller/home_screen_controller.dart';
 import 'package:musicapp/core/resources/alignment_manager.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/height_manager.dart';
@@ -14,7 +15,6 @@ import 'package:musicapp/features/home/widget/custom_textfiled_widget.dart';
 
 class HomeScreen1 extends StatelessWidget {
   const HomeScreen1({super.key});
-
   @override
   Widget build(BuildContext context) {
     return SafeArea(
@@ -45,6 +45,11 @@ class HomeScreen1 extends StatelessWidget {
                     SizedBox(height: HeightManager.h24),
 
                     CustomRecentlyplayedWidget(
+                      ontap: () {
+                        HomeScreenController.navigatorToPlayMusicScreen(
+                          context,
+                        );
+                      },
                       recentlyPlayedModels: RecentlyPlayedModel.sampleSongs,
                     ),
 

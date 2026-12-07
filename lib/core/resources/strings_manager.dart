@@ -24,4 +24,5 @@ class StringsManager {
   static const String kDuaLipaArtistText = "Dua Lipa";
   static const String kYouBelongWithMeSongText = "You Belong With Me";
   static const String kTaylorSwiftArtistText = "Taylor Swift";
+  static const String kNowplayingText = "Now playing";
 }
