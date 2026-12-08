@@ -29,4 +29,10 @@ class StringsManager {
   static const String kplaylistText = "playlist";
   static const String kdownloadText = "download";
   static const String kmoreText = "more";
+  static const String kUpNextText = "Up Next";
+  static const String kQueueText = "Queue";
+  static const String ksingmetosleepText = "sing me to sleep";
+  static const String kalanwalkerText = "alan walker";
+  static const String kTime1 = "2:05";
+  static const String kTime2 = "3:45";
 }
