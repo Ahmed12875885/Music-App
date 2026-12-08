@@ -29,7 +29,8 @@ class PlayMusicScreen extends StatelessWidget {
         Column(
           children: [
             CustomPlayScreenClipp(),
-            CustomPlayactionPlayscreen(),
+            CustomPlayactionPlayscreen(onChanged: (double value) {  }, value: 0.5,),
+            
           ],
         ),
         

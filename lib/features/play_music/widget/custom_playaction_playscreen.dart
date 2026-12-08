@@ -9,66 +9,85 @@ import 'package:musicapp/core/resources/size_manager.dart';
 import 'package:musicapp/core/resources/width_manager.dart';
 
 class CustomPlayactionPlayscreen extends StatelessWidget {
-  const CustomPlayactionPlayscreen({super.key});
-
+  const CustomPlayactionPlayscreen({super.key, required this.onChanged, required this.value});
+  final ValueChanged<double> onChanged;
+  final double value;
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(PaddingManager.p16),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        children: [
-          Icon(Icons.shuffle, color: ColorsManager.kcolorwhite),
-          Container(
-            width: WidthManager.w36,
-            height: HeightManager.h36,
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y_1),
-                end: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y1),
-                colors: [ColorsManager.kcolor4, ColorsManager.kcolor5],
+    return Column(
+      children: [
+        Padding(
+          padding: const EdgeInsets.all(PaddingManager.p16),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Icon(Icons.shuffle, color: ColorsManager.kcolorwhite),
+              Container(
+                width: WidthManager.w36,
+                height: HeightManager.h36,
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment(
+                      AlignmentManagerX.x0,
+                      AlignmentManagerY.y_1,
+                    ),
+                    end: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y1),
+                    colors: [ColorsManager.kcolor4, ColorsManager.kcolor5],
+                  ),
+                  borderRadius: BorderRadius.circular(RadiusManager.r20),
+                ),
+                child: Icon(
+                  Icons.skip_previous_outlined,
+                  color: ColorsManager.kcolorwhite,
+                  size: SizeManager.s30,
+                ),
               ),
-              borderRadius: BorderRadius.circular(RadiusManager.r20),
-            ),
-            child: Icon(
-              Icons.skip_previous_outlined,
-              color: ColorsManager.kcolorwhite,
-              size: SizeManager.s30,
-            ),
-          ),
-          Container(
-            width: WidthManager.w60,
-            height: HeightManager.h60,
-            decoration: BoxDecoration(
-              color: ColorsManager.kcolor5,
-              borderRadius: BorderRadius.circular(RadiusManager.r50),
-            ),
-            child: Icon(
-              Icons.pause,
-              color: ColorsManager.kcolorwhite,
-              size: SizeManager.s30,
-            ),
-          ),
-          Container(
-            width: WidthManager.w36,
-            height: HeightManager.h36,
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y_1),
-                end: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y1),
-                colors: [ColorsManager.kcolor4, ColorsManager.kcolor5],
+              Container(
+                width: WidthManager.w60,
+                height: HeightManager.h60,
+                decoration: BoxDecoration(
+                  color: ColorsManager.kcolor5,
+                  borderRadius: BorderRadius.circular(RadiusManager.r50),
+                ),
+                child: Icon(
+                  Icons.pause,
+                  color: ColorsManager.kcolorwhite,
+                  size: SizeManager.s30,
+                ),
               ),
-              borderRadius: BorderRadius.circular(RadiusManager.r20),
-            ),
-            child: Icon(
-              Icons.skip_next_outlined,
-              color: ColorsManager.kcolorwhite,
-              size: SizeManager.s30,
-            ),
+              Container(
+                width: WidthManager.w36,
+                height: HeightManager.h36,
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment(
+                      AlignmentManagerX.x0,
+                      AlignmentManagerY.y_1,
+                    ),
+                    end: Alignment(AlignmentManagerX.x0, AlignmentManagerY.y1),
+                    colors: [ColorsManager.kcolor4, ColorsManager.kcolor5],
+                  ),
+                  borderRadius: BorderRadius.circular(RadiusManager.r20),
+                ),
+                child: Icon(
+                  Icons.skip_next_outlined,
+                  color: ColorsManager.kcolorwhite,
+                  size: SizeManager.s30,
+                ),
+              ),
+              Icon(Icons.repeat, color: ColorsManager.kcolorwhite),
+            ],
           ),
-          Icon(Icons.repeat, color: ColorsManager.kcolorwhite),
-        ],
-      ),
+        ),
+        Slider(
+          
+          activeColor: ColorsManager.kcolor5,
+          inactiveColor: ColorsManager.kcolorblue,
+          value: value,
+          onChanged: (value) {},
+        ),
+        
+      ],
     );
   }
 }
