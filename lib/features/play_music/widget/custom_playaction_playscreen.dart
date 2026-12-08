@@ -80,7 +80,6 @@ class CustomPlayactionPlayscreen extends StatelessWidget {
           ),
         ),
         Slider(
-          
           activeColor: ColorsManager.kcolor5,
           inactiveColor: ColorsManager.kcolorblue,
           value: value,
