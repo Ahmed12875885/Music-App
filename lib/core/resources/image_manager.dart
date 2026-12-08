@@ -9,4 +9,5 @@ class ImageManager {
   static const String kimage8 = "assets/images/image8.png";
   static const String kimage9 = "assets/images/image9.png";
   static const String kimage10 = "assets/images/image10.png";
+  static const String kimage11 = "assets/images/image11.png";
 }
