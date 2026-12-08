@@ -16,7 +16,7 @@ class CustomContinerPlayscreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
               decoration: BoxDecoration(
-                color: ColorsManager.kcolor5.withOpacity(OpacityManager.o0_5),
+                color: ColorsManager.kcolor5.withValues(alpha: OpacityManager.o0_5),
                 borderRadius: BorderRadius.circular(RadiusManager.r10),
               ),
               width: WidthManager.w362,
