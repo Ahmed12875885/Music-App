@@ -5,4 +5,5 @@ class FontSizeManager {
   static const double kfontSize18 = 18;
   static const double kfontSize15 = 15;
   static const double kfontSize12 = 12;
+  static const double kfontSize8 = 8;
 }

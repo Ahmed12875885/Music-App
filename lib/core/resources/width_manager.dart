@@ -5,5 +5,5 @@ class WidthManager {
   static const double w12 = 12;
   static const double w60 = 60;
   static const double w36 = 36;
-
+  static const double w252 = 252;
 }

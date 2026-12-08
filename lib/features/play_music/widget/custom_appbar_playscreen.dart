@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:musicapp/core/resources/colors_manager.dart';
 import 'package:musicapp/core/resources/font_size_manager.dart';
 import 'package:musicapp/core/resources/size_manager.dart';
@@ -12,6 +13,9 @@ class CustomAppbarPlayscreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return 
         AppBar(
+          automaticallyImplyLeading: false,
+        backgroundColor: Colors.transparent,
+        systemOverlayStyle: SystemUiOverlayStyle.dark,
         actions: [
           Icon(Icons.share,color: ColorsManager.kcolorwhite,size: SizeManager.s20),
           SizedBox(width: WidthManager.w16,),
@@ -21,7 +25,7 @@ class CustomAppbarPlayscreen extends StatelessWidget {
         title:Text(StringsManager.kNowplayingText,style: TextStyle(color: ColorsManager.kcolorwhite,fontSize: FontSizeManager.kfontSize18),) ,
         centerTitle: true,
         leading: Icon(Icons.arrow_back_ios,color: Colors.white,size: SizeManager.s20,),
-        backgroundColor: Colors.transparent,
+        
       );
   }
   

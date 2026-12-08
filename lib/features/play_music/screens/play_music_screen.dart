@@ -26,12 +26,14 @@ class PlayMusicScreen extends StatelessWidget {
           ),
         ),
         child: 
-        Column(
-          children: [
-            CustomPlayScreenClipp(),
-            CustomPlayactionPlayscreen(onChanged: (double value) {  }, value: 0.5,),
-            
-          ],
+        SingleChildScrollView(
+          child: Column(
+            children: [
+              CustomPlayScreenClipp(),
+              CustomPlayactionPlayscreen(onChanged: (double value) {  }, value: 0.5,),
+              
+            ],
+          ),
         ),
         
       ),
